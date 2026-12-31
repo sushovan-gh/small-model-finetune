@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "counts": {
+    "demos": 2,
+    "train": 320,
+    "validation": 32,
+    "test": 24,
+    "test_shifted": 24
+  },
+  "sha256": {
+    "demos": "4ad75ac6f67fa060d60750bfb29fdc4769001e70e9064b715877bdc10a785e65",
+    "train": "9fb5cca4985a3e7a76ce8db330fe76499cfc98c6deb062a03817dff680961493",
+    "validation": "15bf6ffe339037eddd60e4e20a505b50fef94a26dd9c1a44e1ab811c3e684362",
+    "test": "71453b7cedeb648e37a1782a9cf9582ce7d1e3877056ffbe03acd74d38297333",
+    "test_shifted": "c2466daa950a3f291670785d21550189c23716e7b430245fb3cbe32ea9a6cbe8"
+  }
+}

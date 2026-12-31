@@ -1,0 +1,2 @@
+{"id":"demos-0000","split":"demos","text":"Current booking: 1001. You charged me twice for the road bike. Please refund my payment. There is no rush.","target":{"booking":"BK-1001","dept":"PAY","priority":3,"refund":true}}
+{"id":"demos-0001","split":"demos","text":"My member ID is 1002. My city bike has not been delivered. The brakes failed while I was riding.","target":{"booking":null,"dept":"LOG","priority":1,"refund":false}}

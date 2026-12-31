@@ -1,0 +1,5 @@
+comparison,n,lora_only_correct,other_only_correct,both_correct,both_wrong
+lora vs base_zero,48,23,0,0,25
+lora vs base_few,48,21,0,2,25
+lora vs qwen7b_zero,48,14,1,9,24
+lora vs qwen7b_few,48,6,11,17,14

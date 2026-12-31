@@ -1,0 +1,38 @@
+# Model weights, adapters, checkpoints and exports
+artifacts/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.npz
+
+# Local results from pilots
+results/pilot/
+results/fresh/
+results/logs/
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.env
+.env.*
+*.tmp
+*.log
+.idea/
+.vscode/
+scratch/
+
+# Publish the evaluated adapter so inference does not require retraining.
+!adapters/lora/adapter_model.safetensors

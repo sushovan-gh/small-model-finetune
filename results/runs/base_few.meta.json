@@ -1,0 +1,27 @@
+{
+  "fingerprint": {
+    "arm": "base_few",
+    "settings": {
+      "backend": "hf",
+      "weights": "base",
+      "few_shot": true,
+      "full_prompt": true,
+      "optional": false
+    },
+    "dataset_sha256": "2d6d88784cc5f11c34878b0ff9bd4a632937e6e6c8f5351fe7ce6419ec2cfc37",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "adapter_sha256": null,
+    "system_prompt": "Extract compact JSON with keys booking, dept, priority, refund.\nbooking: BK- followed by the current 4-digit booking number, or null if absent. Ignore member IDs, customer numbers and previous bookings.\ndept: PAY=payment, LOG=delivery, FIX=repair, USER=account.\npriority: 1 for any safety hazard; otherwise 2 if action is needed today or tomorrow; otherwise 3.\nrefund: true only if the customer requests money back; otherwise false.\nOutput only JSON.",
+    "max_new_tokens": 96,
+    "threads": 7,
+    "limit": null
+  },
+  "complete": true,
+  "peak_ram_mb": 2486.939648,
+  "runtime": "transformers",
+  "precision": "float32",
+  "disk_mb": 999.59769,
+  "adapter_mb": 0.0,
+  "device": "cpu",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41"
+}

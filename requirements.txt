@@ -1,0 +1,6 @@
+# Lightweight dependencies for offline tests, data generation and reporting.
+httpx==0.29.0
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+ruff==0.17.8
